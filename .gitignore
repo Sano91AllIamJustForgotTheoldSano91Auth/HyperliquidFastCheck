@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (in case of local tooling, e.g. `npx serve`)
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log

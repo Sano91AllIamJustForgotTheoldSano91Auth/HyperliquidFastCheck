@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hyperliquid Fast Check</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Hyperliquid Fast Check</div>
+    <div class="nav">
+      <button id="prevBtn" class="nav-btn" title="Previous (←)">&#8592;</button>
+      <div class="token-info">
+        <span id="tokenName">—</span>
+        <span id="tokenIndex" class="token-index"></span>
+      </div>
+      <button id="nextBtn" class="nav-btn" title="Next (→)">&#8594;</button>
+    </div>
+    <div id="status" class="status"></div>
+  </header>
+
+  <main class="chart-stack">
+    <section class="chart-row">
+      <div class="chart-label">Weekly</div>
+      <div id="chartWeekly" class="chart-container"></div>
+    </section>
+    <section class="chart-row">
+      <div class="chart-label">Daily</div>
+      <div id="chartDaily" class="chart-container"></div>
+    </section>
+    <section class="chart-row">
+      <div class="chart-label">2 Hour</div>
+      <div id="chart2h" class="chart-container"></div>
+    </section>
+  </main>
+
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="spinner"></div>
+    <div id="loadingText">Loading universe…</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

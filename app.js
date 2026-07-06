@@ -208,6 +208,11 @@
 
   function renderSeries(chartObj, data) {
     chartObj.series.setData(data);
+    // Panning/zooming (dragging the price axis, scroll-zooming the time axis)
+    // overrides auto-scale/auto-fit as sticky chart-level state that survives
+    // setData(). Reset both explicitly so every token starts from the same view.
+    chartObj.series.priceScale().applyOptions({ autoScale: true });
+    chartObj.chart.timeScale().resetTimeScale();
     chartObj.chart.timeScale().fitContent();
   }
 
